@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ocx.kdco.dev/schemas/v2/registry.json",
+  "name": "Blpeng",
+  "version": "0.0.1",
+  "author": "blpeng",
+  "opencode": "1.0.0",
+  "ocx": "1.0.16",
+  "components": [
+    {
+      "name": "blpeng-profile",
+      "type": "profile",
+      "description": "Blpeng's OpenCode profile with plugins and provider settings"
+    }
+  ]
+}

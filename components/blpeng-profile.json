@@ -1,0 +1,32 @@
+{
+  "name": "blpeng-profile",
+  "versions": {
+    "1.0.0": {
+      "name": "blpeng-profile",
+      "type": "profile",
+      "description": "Blpeng's OpenCode profile with plugins and provider settings",
+      "files": [
+        {
+          "path": "profiles/blpeng/opencode.jsonc",
+          "target": "opencode.jsonc"
+        },
+        {
+          "path": "profiles/blpeng/AGENTS.md",
+          "target": "AGENTS.md"
+        }
+      ],
+      "dependencies": [],
+      "opencode": {
+        "plugin": [
+          "oh-my-opencode@",
+          "@franlol/opencode-md-table-formatter",
+          "opencode-anthropic-oauth",
+          "opencode-openai-codex-auth"
+        ]
+      }
+    }
+  },
+  "dist-tags": {
+    "latest": "1.0.0"
+  }
+}
