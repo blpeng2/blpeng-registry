@@ -1,0 +1,44 @@
+{
+	// OCX Registry Starter Template
+	// Use this as a starting point for creating your own component registry
+	//
+	// Schema reference: https://ocx.kdco.dev/schemas/v2/registry.json
+	// Documentation: https://github.com/kdcokenny/ocx
+
+	"$schema": "https://ocx.kdco.dev/schemas/v2/registry.json",
+	"name": "Blpeng",
+	// Registry refs use the alias chosen by users via:
+	// ocx registry add <url> --name <alias>
+	"version": "0.0.1",
+	"author": "blpeng",
+
+	// Compatibility versions
+	"opencode": "1.0.0", // Minimum OpenCode version required
+	"ocx": "1.0.16", // Minimum OCX CLI version required
+
+	"components": [
+		{
+			"name": "blpeng-profile",
+			"type": "profile",
+			"description": "Blpeng's OpenCode profile with plugins and provider settings",
+			"files": [
+				{
+					"path": "profiles/blpeng/opencode.jsonc",
+					"target": "opencode.jsonc"
+				},
+				{
+					"path": "profiles/blpeng/AGENTS.md",
+					"target": "AGENTS.md"
+				}
+			],
+			"opencode": {
+				"plugin": [
+					"oh-my-opencode@",
+					"@franlol/opencode-md-table-formatter",
+					"opencode-anthropic-oauth",
+					"opencode-openai-codex-auth"
+				]
+			}
+		}
+	]
+}

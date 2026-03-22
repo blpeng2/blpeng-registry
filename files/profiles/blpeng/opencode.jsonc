@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "oh-my-opencode@",
+    "@franlol/opencode-md-table-formatter",
+    "opencode-anthropic-oauth",
+    "opencode-openai-codex-auth"
+  ],
+  "provider": {
+    "openai": {
+      "name": "OpenAI",
+      "models": {
+        "gpt-5.4": {
+          "options": {
+            "serviceTier": "priority"
+          }
+        }
+      }
+    }
+  }
+}
